@@ -1,0 +1,24 @@
+<form action="/books/create" method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="title" placeholder="Название"><br><br>
+
+    <input type="text" name="description" placeholder="Описание"><br><br>
+
+    <input type="text" name="authors" placeholder="Автор"><br><br>
+
+    <label>
+        <input type="checkbox" name="favorite">
+        Избранное
+    </label>
+
+    <br><br>
+
+    <input type="text" name="fileCover" placeholder="Обложка"><br><br>
+
+    <input type="text" name="fileName" placeholder="Название файла"><br><br>
+
+    <input type="file" name="fileBook"><br><br>
+
+    <button type="submit">Создать</button>
+
+</form>

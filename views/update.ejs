@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit</title>
+</head>
+<body>
+
+<h1>Редактирование</h1>
+
+<form action="/books/update/<%= book.id %>" method="POST">
+
+<input
+    name="title"
+    value="<%= book.title %>"
+>
+
+<br>
+
+<input
+    name="description"
+    value="<%= book.description %>"
+>
+
+<br>
+
+<input
+    name="authors"
+    value="<%= book.authors %>"
+>
+
+<br>
+
+<button>Сохранить</button>
+
+</form>
+
+</body>
+</html>

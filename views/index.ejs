@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Books</title>
+</head>
+<body>
+
+<h1>Список книг</h1>
+
+<a href="/books/create">Добавить книгу</a>
+
+<ul>
+<% books.forEach(book => { %>
+    <li>
+        <%= book.title %>
+
+        <a href="/books/<%= book.id %>">Просмотр</a>
+
+        <a href="/books/update/<%= book.id %>">Редактировать</a>
+    </li>
+<% }) %>
+</ul>
+
+</body>
+</html>

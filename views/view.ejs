@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book</title>
+</head>
+<body>
+
+<h1><%= book.title %></h1>
+
+<p><%= book.description %></p>
+
+<p>Автор: <%= book.authors %></p>
+
+<a href="/api/books/<%= book.id %>/download">
+    Скачать книгу
+</a>
+
+<br><br>
+
+<a href="/books">Назад</a>
+
+</body>
+</html>

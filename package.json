@@ -11,6 +11,7 @@
     "start": "pm2 start index.js"
   },
   "dependencies": {
+    "ejs": "^6.0.1",
     "express": "^5.2.1",
     "multer": "^2.2.0",
     "pm2": "^7.0.1"
